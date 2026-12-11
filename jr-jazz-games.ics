@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Team 518B//Games//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jr. Jazz Games (5th Grade)
+BEGIN:VTIMEZONE
+TZID:America/Denver
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0700
+TZNAME:MST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0600
+TZNAME:MDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:team518b-game1-2027@hljman.github.io
+DTSTAMP:20261211T232000Z
+DTSTART;TZID=America/Denver:20270109T090000
+DTEND;TZID=America/Denver:20270109T100000
+SUMMARY:Jr. Jazz Game (5th Grade) vs 504B
+LOCATION:Skyridge High School\, Main Gym 1\, Lehi\, UT
+DESCRIPTION:Away game: wear PURPLE. Arrive early. Times can change\; Coach Jason will text any changes. Official schedule: quickscores.com/lehi
+END:VEVENT
+BEGIN:VEVENT
+UID:team518b-game2-2027@hljman.github.io
+DTSTAMP:20261211T232000Z
+DTSTART;TZID=America/Denver:20270116T160000
+DTEND;TZID=America/Denver:20270116T170000
+SUMMARY:Jr. Jazz Game (5th Grade) vs 512B
+LOCATION:Legacy Center\, North Court\, Lehi\, UT
+DESCRIPTION:Home game: wear WHITE. Arrive early. Times can change\; Coach Jason will text any changes. Official schedule: quickscores.com/lehi
+END:VEVENT
+BEGIN:VEVENT
+UID:team518b-game3-2027@hljman.github.io
+DTSTAMP:20261211T232000Z
+DTSTART;TZID=America/Denver:20270123T120000
+DTEND;TZID=America/Denver:20270123T130000
+SUMMARY:Jr. Jazz Game (5th Grade) vs 511B
+LOCATION:Willowcreek Middle School\, Lehi\, UT
+DESCRIPTION:Home game: wear WHITE. Arrive early. Times can change\; Coach Jason will text any changes. Official schedule: quickscores.com/lehi
+END:VEVENT
+BEGIN:VEVENT
+UID:team518b-game4-2027@hljman.github.io
+DTSTAMP:20261211T232000Z
+DTSTART;TZID=America/Denver:20270130T120000
+DTEND;TZID=America/Denver:20270130T130000
+SUMMARY:Jr. Jazz Game (5th Grade) vs 510B
+LOCATION:Legacy Center\, North Court\, Lehi\, UT
+DESCRIPTION:Home game: wear WHITE. Arrive early. Times can change\; Coach Jason will text any changes. Official schedule: quickscores.com/lehi
+END:VEVENT
+BEGIN:VEVENT
+UID:team518b-game5-2027@hljman.github.io
+DTSTAMP:20261211T232000Z
+DTSTART;TZID=America/Denver:20270206T120000
+DTEND;TZID=America/Denver:20270206T130000
+SUMMARY:Jr. Jazz Game (5th Grade) vs 507B
+LOCATION:Legacy Center\, South Court\, Lehi\, UT
+DESCRIPTION:Away game: wear PURPLE. Arrive early. Times can change\; Coach Jason will text any changes. Official schedule: quickscores.com/lehi
+END:VEVENT
+BEGIN:VEVENT
+UID:team518b-game6-2027@hljman.github.io
+DTSTAMP:20261211T232000Z
+DTSTART;TZID=America/Denver:20270213T080000
+DTEND;TZID=America/Denver:20270213T090000
+SUMMARY:Jr. Jazz Game (5th Grade) vs 519B
+LOCATION:Lehi Jr. High\, Lehi\, UT
+DESCRIPTION:Home game: wear WHITE. Arrive early. Times can change\; Coach Jason will text any changes. Official schedule: quickscores.com/lehi
+END:VEVENT
+BEGIN:VEVENT
+UID:team518b-game7-2027@hljman.github.io
+DTSTAMP:20261211T232000Z
+DTSTART;TZID=America/Denver:20270220T100000
+DTEND;TZID=America/Denver:20270220T110000
+SUMMARY:Jr. Jazz Game (5th Grade) vs 503B
+LOCATION:Willowcreek Middle School\, Lehi\, UT
+DESCRIPTION:Away game: wear PURPLE. Arrive early. Times can change\; Coach Jason will text any changes. Official schedule: quickscores.com/lehi
+END:VEVENT
+BEGIN:VEVENT
+UID:team518b-game8-2027@hljman.github.io
+DTSTAMP:20261211T232000Z
+DTSTART;TZID=America/Denver:20270227T190000
+DTEND;TZID=America/Denver:20270227T200000
+SUMMARY:Jr. Jazz Game (5th Grade) vs 506B
+LOCATION:Curtis Center\, Lehi\, UT
+DESCRIPTION:Away game: wear PURPLE. Arrive early. Times can change\; Coach Jason will text any changes. Official schedule: quickscores.com/lehi
+END:VEVENT
+END:VCALENDAR
